@@ -1,0 +1,8 @@
+# veri depoya konmuyor
+census/
+census.zip
+*.gz
+*.csv
+*.arff
+*.joblib
+.ipynb_checkpoints/
