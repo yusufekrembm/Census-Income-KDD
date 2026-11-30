@@ -16,7 +16,7 @@
 
 ## Sunum videosu
 
-- **Proje 1:** [Google Drive bağlantısı]
+- **Proje 1:** https://drive.google.com/file/d/1_9ETFm3zicGkpEAZ0T7d4KAgpOGaNRJl/view?usp=sharing
 
 ## Soru
 
@@ -47,7 +47,7 @@
 
 ## Çalıştırma
 
-1. Defteri Colab'da açın: [Proje 1 Colab bağlantısı]
+1. Defteri Colab'da açın: https://colab.research.google.com/github/yusufekrembm/Census-Income-KDD/blob/main/proje1/BIL545_Proje1_GelirAnaliz.ipynb
 2. Veri ilk hücrelerde otomatik indirilir.
 3. **Çalışma Zamanı → Tümünü çalıştır.** Kütüphane sürümleri defterin ilk hücresinde yazdırılır. Bütün defter yaklaşık 10–15 dakika sürer; en uzun hücre 2.1.
 
